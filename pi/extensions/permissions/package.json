@@ -1,0 +1,12 @@
+{
+  "name": "pi-permissions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Critical-write confirmations with a /full-access bypass",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension"],
+  "pi": { "extensions": ["./index.ts"] },
+  "scripts": { "test": "node --experimental-strip-types --test tests/*.test.ts" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
+  "engines": { "node": ">=22.19.0" }
+}
