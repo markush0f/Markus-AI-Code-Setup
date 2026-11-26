@@ -1,0 +1,5 @@
+__pycache__/
+# Archivos generados por herdr-app check.
+mods/*/gpui-kit.d.ts
+mods/*/herdr.d.ts
+mods/*/jsconfig.json

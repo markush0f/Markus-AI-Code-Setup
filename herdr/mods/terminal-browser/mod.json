@@ -1,0 +1,14 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Terminal Browser: abrir a la derecha",
+      "command": "terminal.open",
+      "args": {
+        "place": "right",
+        "argv": ["terminal-browser", "open"]
+      },
+      "words": "browser navegador web"
+    }
+  ]
+}
