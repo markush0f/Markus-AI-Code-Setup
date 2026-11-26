@@ -1,5 +1,39 @@
 # Markus-AI-Code-Setup
 
+## Instalar la configuración de Pi
+
+Desde la raíz de este repositorio, ejecuta un único script:
+
+```bash
+bash pi/install.sh
+```
+
+Requiere `pi`, Node.js 22.19 o superior (con `npx`), `git` y conexión a Internet.
+Instala todas las extensiones de `pi/extensions/install.sh` (incluido Ponytail, preguntas y permisos con `/full-access`), registra y descarga el MCP de Playwright y copia el tema Markus Minimal, dejándolo como predeterminado. Desactiva la copia anterior `intermediate-permissions.ts` para no duplicar la política.
+Usa la configuración personal de Pi (`~/.pi/agent`, o `PI_CODING_AGENT_DIR` si está definido), conserva los ajustes existentes y crea una copia de seguridad antes de cambiar el tema. Si un paso falla, se detiene; lo ya instalado no se revierte. Puedes volver a ejecutarlo.
+
+Después, abre `pi` o ejecuta `/reload`. Conserva este repositorio en su ubicación: el plugin local de preguntas se carga desde aquí. Las claves de proveedores y servicios se configuran aparte; el script no descarga herramientas que solo aparecen como recomendaciones en la tabla inferior ni los navegadores de Playwright.
+
+Pruebas del instalador, sin descargar paquetes ni modificar tu configuración personal:
+
+```bash
+node --test pi/tests/*.test.mjs
+```
+
+## Instalar Herdr App
+
+Con la aplicación abierta:
+
+```bash
+./herdr/install.sh
+```
+
+Instala el editor nativo, Terminal Browser, GitView y Usage Limits para **Herdr App**. Files abre archivos editables y **Ctrl+S** guarda. Requiere `herdr-app`, Git y Python 3, y curl si faltan descargas.
+
+[Detalles y herramientas opcionales](herdr/README.md). Este comando es para **Herdr App**, no para Herdr TUI.
+
+## Herramientas recomendadas
+
 | Herramienta | Uso principal | Configuración recomendada | Cuándo usarla | Link |
 |---|---|---|---|---|
 | Serena | Navegación y edición semántica del código | Solo language servers necesarios por proyecto | Siempre | https://github.com/oraios/serena |
