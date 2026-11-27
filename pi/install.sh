@@ -18,6 +18,7 @@ if (major < 22 || (major === 22 && minor < 19)) {
 }
 '
 
+bash "$SCRIPT_DIR/../shared/install_rtk.sh" pi
 bash "$SCRIPT_DIR/extensions/install.sh"
 bash "$SCRIPT_DIR/mcps/install.sh"
 bash "$SCRIPT_DIR/themes/minimal/install-theme.sh"
@@ -29,4 +30,4 @@ if [[ -f "$legacy" ]]; then
   mv "$legacy" "$legacy.disabled"
 fi
 
-printf '\nInstalación completa: extensiones, MCPs y tema. Abre pi o ejecuta /reload.\n'
+printf '\nInstalación completa: RTK, extensiones, MCPs y tema. Abre pi o ejecuta /reload.\n'

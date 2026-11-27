@@ -1,11 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-if ! command -v pi >/dev/null 2>&1; then
-  printf 'Error: pi no está instalado o no se encuentra en el PATH.\n' >&2
-  exit 1
-fi
+for dependency in pi python3 git; do
+  if ! command -v "$dependency" >/dev/null 2>&1; then
+    printf 'Error: falta %s en el PATH.\n' "$dependency" >&2
+    exit 1
+  fi
+done
 
+root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
+bash "$root/shared/install_ponytail.sh"
+ponytail="${PONYTAIL_DIR:-$root/shared/vendor/ponytail}"
+agent_dir="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
 extensions=(
   npm:pi-mcp-adapter
   npm:pi-web-access
@@ -16,7 +22,7 @@ extensions=(
   "$(cd "$(dirname "$0")/permissions" && pwd)"
   npm:@juicesharp/rpiv-todo
   npm:@hank-warren/pi-plan-mode
-  git:github.com/DietrichGebert/ponytail@ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10
+  "$ponytail"
 )
 
 # Instala las extensiones en la configuración personal de pi.
@@ -24,5 +30,20 @@ for extension in "${extensions[@]}"; do
   printf 'Instalando %s...\n' "$extension"
   pi install "$extension"
 done
+
+legacy_packages="$(python3 - "$agent_dir/settings.json" <<'PY'
+import json, sys
+from pathlib import Path
+path = Path(sys.argv[1])
+if path.exists():
+    for item in json.loads(path.read_text()).get('packages', []):
+        source = item if isinstance(item, str) else item.get('source', '') if isinstance(item, dict) else ''
+        if source.startswith('git:github.com/DietrichGebert/ponytail@'):
+            print(source)
+PY
+)"
+while IFS= read -r legacy; do
+  [[ -z "$legacy" ]] || pi remove "$legacy" --no-approve
+done <<< "$legacy_packages"
 
 printf 'Se instalaron correctamente %s extensiones.\n' "${#extensions[@]}"

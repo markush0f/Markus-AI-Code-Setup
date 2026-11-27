@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "recraft": {
+      "url": "https://mcp.recraft.ai/mcp",
+      "description": "Generate and edit raster and vector graphics with Recraft."
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "description": "Automatización de navegador con Playwright."
+    }
+  }
+}

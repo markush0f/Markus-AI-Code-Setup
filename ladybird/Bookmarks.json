@@ -1,0 +1,749 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "39983165-606c-5d83-abfa-b97af8b1ae8d",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/",
+      "title": "GitHub"
+    },
+    {
+      "id": "21d7caf3-67d4-56e5-ba9f-3c69ae6aaccd",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://mail.google.com/mail/u/0/#inbox",
+      "title": "Gmail"
+    },
+    {
+      "id": "875e72dc-4d93-5620-9aba-3a37f561cbf4",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.deepl.com/es/translator",
+      "title": "no se ingles "
+    },
+    {
+      "id": "60a4bedc-c9b6-5bd0-8e9e-5bd530a850fe",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.youtube.com/?gl=ES&hl=es&themeRefresh=1",
+      "title": "YouTube"
+    },
+    {
+      "id": "442d1d65-bd0a-548e-9f04-434503e8e222",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://chat.openai.com/?model=text-davinci-002-render-sha",
+      "title": "Pana Miguel"
+    },
+    {
+      "id": "bf920816-705e-5d53-b22d-e4191784bfb2",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://gemini.google.com/app?hl=es-ES",
+      "title": "Pana Juan"
+    },
+    {
+      "id": "010c0991-8cab-5383-8630-7c274276596a",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://httpie.io/app",
+      "title": "WEB SETUP / HTTPIE"
+    },
+    {
+      "id": "2562ae3c-f310-590f-a927-d58e0f77209b",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://skillsmp.com/es",
+      "title": "IA / Marketplace de Agent Skills - Claude, Codex y ChatGPT Skills | SkillsMP"
+    },
+    {
+      "id": "8ab87850-d3f6-5a24-adc0-8d74d23dc39b",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://antigravity.codes/",
+      "title": "IA / Antigravity Codes"
+    },
+    {
+      "id": "9343515e-bbdb-552c-a7ea-00e6ff93ffed",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/KalyanKS-NLP/llm-engineer-toolkit",
+      "title": "IA / llm enginer"
+    },
+    {
+      "id": "f3399a81-9384-562b-9c93-5daec0ade649",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://platform.openai.com/settings/organization/usage",
+      "title": "IA / OPENAI / Tokens usages"
+    },
+    {
+      "id": "f6bbd797-2db5-5d81-8802-707663c218a0",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://vapi.ai/",
+      "title": "IA / Vapi - Build Advanced Voice AI Agents"
+    },
+    {
+      "id": "dd625306-fd50-522f-9b0e-84acb79db0e1",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "title": "IA / rasbt/LLMs-from-scratch: Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
+    },
+    {
+      "id": "eb0a0502-f09e-5364-adcc-23788603d4ef",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://skills.sh/",
+      "title": "IA / The Agent Skills Directory"
+    },
+    {
+      "id": "660289d0-16c7-5c2b-987b-38bba6b1cca1",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.canirun.ai/",
+      "title": "IA / CanIRun.ai — Can your machine run AI models?"
+    },
+    {
+      "id": "feb249fb-a640-594e-80c5-e53756c87861",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://getdesign.md/",
+      "title": "IA / DESIGN.MD collection"
+    },
+    {
+      "id": "6c0ea7c9-85af-5f4a-8d4b-0081aa4e62b3",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/cheahjs/free-llm-api-resources",
+      "title": "IA / cheahjs/free-llm-api-resources: A list of free LLM inference resources accessible via API."
+    },
+    {
+      "id": "470f8e51-fb3a-5146-b5fd-467f81ba076b",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "title": "IA / Codegraph"
+    },
+    {
+      "id": "5066c5f5-f043-5d3b-96dd-bbf5b26ccb2d",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "title": "IA / DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+    },
+    {
+      "id": "fd9c5805-c430-5638-9ac3-2f05c81c8178",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.ui-skills.com/",
+      "title": "IA / UI Skills for Design Engineers | Curated Skill Directory"
+    },
+    {
+      "id": "6ffc009e-0ca5-553a-8f5e-22e7b873f731",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://build.nvidia.com/models",
+      "title": "IA / build.nvidia.com/models"
+    },
+    {
+      "id": "b8c1c249-d0a9-53d4-b66f-9267884b6d2c",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://impeccable.style/",
+      "title": "IA / Impeccable: The missing upgrade to Anthropic's impeccable skill"
+    },
+    {
+      "id": "de9b0819-111c-53be-a5b2-2d180e8ce450",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/pipecat-ai/pipecat",
+      "title": "IA / pipecat-ai/pipecat: Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community."
+    },
+    {
+      "id": "5db4ecb8-4a43-5a36-98b4-245fe347d24f",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://cursor.com/dashboard/spending",
+      "title": "IA / Cursor"
+    },
+    {
+      "id": "1128c03f-6ca6-5212-ad61-b08dbcc39b29",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://designeer.xyz/",
+      "title": "IA / Designeer: Inspiration, resources, tools & portfolios"
+    },
+    {
+      "id": "ad89e940-dfa1-5e8c-9656-b4bec7fa96e6",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://excalidraw.com/",
+      "title": "TOOLS / Excalidraw"
+    },
+    {
+      "id": "e1bc371c-2dd4-56d1-aa3b-88259a05a579",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://heroicons.com/",
+      "title": "TOOLS / ICONS / Heroicons"
+    },
+    {
+      "id": "f50662b6-7d02-538d-9aee-232247c48dc4",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://svgl.app/",
+      "title": "TOOLS / ICONS / A beautiful library with SVG logos - Svgl"
+    },
+    {
+      "id": "70dcef0a-6fbb-54a9-b40e-24574a958d93",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://phosphoricons.com/",
+      "title": "TOOLS / ICONS / Phosphor Icons"
+    },
+    {
+      "id": "3cab7e43-ffd4-5c3c-8738-89c81fa4483f",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://icons0.dev/",
+      "title": "TOOLS / ICONS / icons0.dev"
+    },
+    {
+      "id": "bb1f6b47-1f3c-5e1f-a809-4a5456e88bbf",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://dashboardicons.com/",
+      "title": "TOOLS / ICONS / Free Dashboard Icons & Logos - Download High-Quality Service Icons"
+    },
+    {
+      "id": "83b3ffbd-b497-568d-96af-571a39263faa",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.jsondataai.com/",
+      "title": "TOOLS / JSON Data AI"
+    },
+    {
+      "id": "7d3863d1-4321-5b88-855c-94b8f0f2f67c",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.drawdb.app/",
+      "title": "TOOLS / DATABASE / drawDB | Online database diagram editor and SQL generator"
+    },
+    {
+      "id": "de7dd195-700f-5dc2-a4e5-ad76f1dcdfcd",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://replit.com/~",
+      "title": "TOOLS / DATABASE / Replit"
+    },
+    {
+      "id": "91b44f76-5750-549a-a22a-55c86f0299c7",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://dbdiagram.io/d",
+      "title": "TOOLS / DATABASE / dbdiagram.io"
+    },
+    {
+      "id": "e3fcecda-070e-5a50-8ec5-08c5513aabf6",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://database.build/",
+      "title": "TOOLS / DATABASE / Postgres Sandbox"
+    },
+    {
+      "id": "b2fb1f3e-288c-5cbf-82a8-5c018b971d22",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://squoosh.app/",
+      "title": "TOOLS / Squoosh"
+    },
+    {
+      "id": "95825bca-c71f-5d71-8b27-6695f8af5fdc",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://quickref.me/",
+      "title": "TOOLS / QuickRef.ME - Quick Reference Cheat Sheet"
+    },
+    {
+      "id": "5a58166a-349c-58a4-8c3c-b69f25c9d9b9",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://overapi.com/",
+      "title": "TOOLS / OverAPI.com | Collecting all the cheat sheets"
+    },
+    {
+      "id": "e0630e98-7694-562d-8a7c-c6d3ff482c10",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://app.quicktype.io/",
+      "title": "TOOLS / Instantly parse JSON in any language | quicktype"
+    },
+    {
+      "id": "d191a5c5-f82c-533a-acd5-bdf6d50bd868",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://sqlmodel.tiangolo.com/tutorial/where/#select-land",
+      "title": "TOOLS / Filter Data - WHERE - SQLModel"
+    },
+    {
+      "id": "b4c83193-6fff-5a85-8654-22da1b287116",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://fonts.bunny.net/",
+      "title": "TOOLS / Bunny Fonts | Explore Faster & GDPR friendly Fonts"
+    },
+    {
+      "id": "25e593b9-698d-5d92-86aa-40a4b8b5fb81",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "title": "TOOLS / VoltAgent/awesome-design-md: A collection of DESIGN.md files inspired by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "id": "a9a38428-49b3-540a-abdc-a981edfc69e0",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/pdfslick/pdfslick",
+      "title": "TOOLS / pdfslick/pdfslick: View and Interact with PDFs in React, SolidJS, Svelte and JavaScript apps"
+    },
+    {
+      "id": "d0aedd0f-0b7a-5c07-a6e4-aee37b7adaec",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://curso-ingles.com/",
+      "title": "INGLES / Curso de inglés online. Tu sitio para aprender inglés gratis."
+    },
+    {
+      "id": "ebdc042e-5861-5941-8c57-77d02ac0d312",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://app.sesame.com/",
+      "title": "INGLES / Speaking"
+    },
+    {
+      "id": "0129972c-e0cd-5b66-9ea4-23a8f0fabe32",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.office.com/?auth=2",
+      "title": "EVIDEN / Inicio | Microsoft 365"
+    },
+    {
+      "id": "51078985-035f-50b9-9248-f019b39ada91",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.gsissc.myatos.net/",
+      "title": "EVIDEN / GitHub"
+    },
+    {
+      "id": "47bc773c-c8b4-5354-8f1d-d5d3ce2b00b8",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://outlook.office.com/mail/",
+      "title": "EVIDEN / Mail - Markus Abramian Medina (ext) - Outlook"
+    },
+    {
+      "id": "277b5edc-21af-557d-99f4-fea12c1c1918",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://machineone4delivery.net/mo4dui/dashboard",
+      "title": "EVIDEN / Eviden MO4D Playground"
+    },
+    {
+      "id": "eda941c6-24bc-532f-849f-8f57f79efbc1",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Xavirocacom/publication/ccffbf7e-d61e-4d63-8813-1394d4421dcb?dcr_ci=Xavirocacom",
+      "title": "JOBS / Postulación fácil - Programador/a - xaviroca.com"
+    },
+    {
+      "id": "83098ef7-4b74-52e7-a634-fb5abfe96fdd",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "http://www.tecnotrabajos.com/",
+      "title": "JOBS / Empleos y ofertas freelance para profesionales de la Red - Tecnotrabajos"
+    },
+    {
+      "id": "04206e1c-6445-5499-ae37-8efdb5e7e2bf",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://bitboxonline.com/",
+      "title": "JOBS / Bitbox"
+    },
+    {
+      "id": "2c851519-6b2e-5210-abae-d777a9798804",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.codebay-innovation.com/careers/",
+      "title": "JOBS / Jobs - Codebay"
+    },
+    {
+      "id": "b835d323-bb86-5f4b-a9b3-6d64adcb60fe",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.desic-sl.com/trabaja-con-nosotros/",
+      "title": "JOBS / Trabaja con nosotros – Desic"
+    },
+    {
+      "id": "5e6d64a3-8128-5cc5-bff9-87bbf33ee16e",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "http://www.tecnotrabajos.com/empleos/por_categoria/ofertas-locales-para-programadores",
+      "title": "JOBS / Programadores – Tecnotrabajos"
+    },
+    {
+      "id": "4d9b2449-d023-5349-803a-0e9d3774d798",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.tecnoempleo.com/enviar.php?nue_fin=&refer=081d153812d9b3cfaa4f&TK=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOjExMTUwNjIsInJlZmVyIjoiMDgxZDE1MzgxMmQ5YjNjZmFhNGYiLCJ0aXBvRW52aW9Kd3QiOiJhbGVydGFzZW1wIiwibmJmIjoxNTQ2Mjk3MjAxLCJleHAiOjE3NzMxMjA3NjR9.2zUOjEhxE8YBVlvmHdW1idnWgeh8Lw3-3MYXUrTsbXk&utm_source=alertas&utm_medium=mail&utm_campaign=8",
+      "title": "JOBS / Enviar CV a la oferta Desarrollador/as Backend o Fullstack ALFRESCO - tecnoempleo.com"
+    },
+    {
+      "id": "965a00b8-2cfd-5f19-bec6-1e3f16de48d0",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://chatgpt.com/c/69ab89f7-14f0-8329-b7dc-b0ea3c564854",
+      "title": "JOBS / Uso de skills.sh"
+    },
+    {
+      "id": "db60da72-3b29-5b23-9416-3a8f19de2f1f",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://pwc.wd3.myworkdayjobs.com/es/Global_Campus_Careers/job/Santa-Cruz-de-Tenerife---DTS---C-Va-Interior-Drsena-Pesquera-24/Servicios-Digitales-y-Tecnolgicos-Santa-Cruz-de-Tenerife_417054WD-1?source=891422",
+      "title": "JOBS / Careers"
+    },
+    {
+      "id": "eb1717c6-1150-5866-ba6a-b0b64d122c24",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://buymeacoffee.com/juniorjobs",
+      "title": "JOBS / JuniorJobs is Los júniors también merecen buenos trabajos!"
+    },
+    {
+      "id": "8bc6df8d-1f24-5c3b-beff-8a7049be0bb7",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://problemhunt.pro/",
+      "title": "JOBS / ProblemHunt | Startup ideas people actually need"
+    },
+    {
+      "id": "af76b896-cb9f-542e-a008-19750332fcee",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://aplicaciones.metrotenerife.com:8443/chronos/admin",
+      "title": "JOBS / ir"
+    },
+    {
+      "id": "9ad69dc6-2286-5129-a4e3-7b046cc21643",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo.html",
+      "title": "JOBS / Protección por desempleo"
+    },
+    {
+      "id": "b1f6d8f5-1bfd-5879-a3d7-35a7a5aaf68d",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://airflow.metrotenerife.com:8080/home",
+      "title": "METRO / Airflow"
+    },
+    {
+      "id": "7cee1f16-5644-58d1-baa8-bb39bb4db453",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://aplicacionesia.metrotenerife.com/",
+      "title": "METRO / Servidor de Aplicaciones IA"
+    },
+    {
+      "id": "bff9899d-e5c8-580c-929b-ebe24ef18e9c",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.portalempleado.net/indexc.html",
+      "title": "METRO / a3innuva | Portal del empleado"
+    },
+    {
+      "id": "dd1d37ca-5b40-50e9-a08e-aab24fb5cd48",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://vault.zoho.eu/app#/unlock/master?routeName=%23%2Fmain%2Fpasswords%2Flist%3Fpage%3D1%26searchIn%3D%255B%2522secretname%2522%252C%2522secretdata%2522%252C%2522securenotes%2522%252C%2522secreturl%2522%252C%2522customcolumn%2522%252C%2522description%2522%255D%26name%3DVIAMOVIL%26isAsc%3Dtrue%26rowPerPage%3D200",
+      "title": "METRO / ZOHO"
+    },
+    {
+      "id": "190b45c1-8d6c-529c-8c7f-e2ae66687163",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://informes.metrotenerife.com:8443/MicroStrategy/servlet/mstrWeb",
+      "title": "METRO / INFORMES METROTENERIFE"
+    },
+    {
+      "id": "6bdb99bf-59f6-576f-8f80-5e1ef2567820",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://10.12.0.11/iclock/api/transactions/",
+      "title": "METRO / Transaction List – Django REST framework"
+    },
+    {
+      "id": "8da1fe36-b8fd-5d43-a73f-0f5f091c7d92",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.radix-ui.com/themes/docs/components/tooltip",
+      "title": "COMPONENTS / Radix"
+    },
+    {
+      "id": "ab607d66-c683-54de-855b-89575ce54560",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://uiverse.io/",
+      "title": "COMPONENTS / Uiverse | The Largest Library of Open-Source UI elements"
+    },
+    {
+      "id": "fa18d581-c8a4-5613-8142-e783a9cdabd4",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://vault.zoho.eu/app#/main/passwords/list?page=1&searchIn=%5B%22secretname%22%2C%22secretdata%22%2C%22securenotes%22%2C%22secreturl%22%2C%22customcolumn%22%2C%22description%22%5D&name=VIAMOVIL&isAsc=true&rowPerPage=200",
+      "title": "COMPONENTS / Administrador de contraseñas en línea"
+    },
+    {
+      "id": "2a362dff-2a4e-5371-8616-6137df28b228",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://ui.shadcn.com/",
+      "title": "COMPONENTS / The Foundation for your Design System - shadcn/ui"
+    },
+    {
+      "id": "028dc8cf-a98d-59b1-8b72-2b1b07b2f815",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://swapy.tahazsh.com/",
+      "title": "COMPONENTS / Swapy"
+    },
+    {
+      "id": "844c7066-c0b7-58ab-a98f-62bc6c1f8581",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/markush0f/virtual-assistant/new/main?filename=README.md",
+      "title": "COMPONENTS / New File at / · markush0f/virtual-assistant"
+    },
+    {
+      "id": "559d04c7-5284-59b8-8f78-cee43cccd027",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://maxikits.com/es/checkout/",
+      "title": "COMPONENTS / Caja - Maxi Kits"
+    },
+    {
+      "id": "0dbc413c-31d6-5c91-ba4c-32e6444f30ae",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://v5.gluestack.io/",
+      "title": "COMPONENTS / gluestack: React & React Native UI components library for Web & Mobile App"
+    },
+    {
+      "id": "98a13e23-7197-5d49-a374-6df1c54e8dda",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.youtube.com/watch?v=DB9fZLcm9Lo",
+      "title": "COMPONENTS / Todo lo que NO sabías de Shadcn (y deberías) - YouTube"
+    },
+    {
+      "id": "536c58c6-d7b2-52a1-a24a-a92dc6a8128a",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://floatui.com/components",
+      "title": "COMPONENTS / Float UI - Introduction"
+    },
+    {
+      "id": "852ab049-0834-52b3-b6c8-2a848d14dd4d",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://uiverse.io/elements",
+      "title": "COMPONENTS / 4348 UI elements: CSS & Tailwind"
+    },
+    {
+      "id": "f32040b8-ed4f-50e2-8203-4c5509147818",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://animejs.com/",
+      "title": "COMPONENTS / Anime.js | JavaScript Animation Engine"
+    },
+    {
+      "id": "1092cb01-2c22-5b22-9dd7-b8883fdcc4e5",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://ap.www.namecheap.com/domains/domaincontrolpanel/markusdev.me/domain",
+      "title": "SERVER / Domain"
+    },
+    {
+      "id": "d2442cbb-9fe3-5919-9fd1-309e3b05830a",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://console.hetzner.com/projects",
+      "title": "SERVER / Projects · Hetzner Console"
+    },
+    {
+      "id": "b814b6db-e339-533d-b07b-5186137499a4",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://dash.cloudflare.com/42b4927e8cd6014a9e15b16b9fefd43e/home",
+      "title": "SERVER / Account home | Abramianmedina@gmail.com's Account | Cloudflare"
+    },
+    {
+      "id": "7e81ac46-c3fe-549e-a56b-bc72b35cfd06",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://my.ionos.es/home/products?origin=CC.NGH.ES",
+      "title": "SERVER / IONOS - Productos"
+    },
+    {
+      "id": "4ba6e796-5a8c-5492-8e0b-92c39f788793",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+      "title": "MODELS / zai-org/GLM-4.7-Flash · Hugging Face"
+    },
+    {
+      "id": "49a45a95-e329-5d9a-bece-c990589893ea",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://dashboard.api-football.com/",
+      "title": "IYV / FOOTBAL API Dashboard"
+    },
+    {
+      "id": "6548644b-2f20-53be-a3b8-9eb64080c5ef",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.temu.com/es/figuras-de-modelos--para---con-estados-unidos-canada-y-mexico-banderas-de--y-trofeos-de-resina-para-fans-perfectas-para-decoraciones-de-fiestas-de-cumpleanos--de---estilos-coleccionables-sorpresa-y-adornos-de-exhibicion-g-606324842671449.html?_oak_mp_inf=ENna9oaw7okBGiA2MWEzZmY1OTM2ZGY0YTgyODQyODNmNDhjNTcwNWNhNyC549Gw3DM%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F3d4b4d28-ce8a-4526-ad9d-af6cbdad9344.jpg&spec_gallery_id=37366119059&refer_page_sn=10009&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=NjEz&_oak_gallery_order=2096717268%2C376587335%2C1940119829%2C224081779%2C303818877&search_key=mundial&refer_page_el_sn=200049&_x_sessn_id=jrm80t2vgc&refer_page_name=search_result&refer_page_id=10009_1777144720605_odi3mkttqa",
+      "title": "IYV / TEMU / figuras modelos estados unidos - Temu Spain"
+    },
+    {
+      "id": "fc8d90f7-f2e0-5f8f-b341-a16c33e5cf88",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://latanime.org/ver/kimetsu-no-yaiba-castillo-infinito-latino-episodio-1",
+      "title": "ANIME / Kimetsu no Yaiba: Castillo infinito Latino episodio 1 — Latanime"
+    },
+    {
+      "id": "1ed7e085-8ef8-52e4-b7c1-eb0becde22b0",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://unsplash.com/es/s/fotos/Gym",
+      "title": "Images / Imágenes de Gym | Descarga imágenes gratuitas en Unsplash"
+    },
+    {
+      "id": "3ed04c22-386a-56d1-ae84-3d62cf0b89a5",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://www.pexels.com/es-es/",
+      "title": "Images / Fotos de stock gratis, imágenes libres de regalías y sin derechos de autor"
+    },
+    {
+      "id": "8523f966-dfc2-5016-a7dd-855f2be509a1",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://github.com/Chuloo/mural",
+      "title": "Ingles"
+    },
+    {
+      "id": "c5f84fcf-05f2-50b8-9d58-76d4beb7a5b8",
+      "dateAdded": 0,
+      "lastModified": 0,
+      "type": "bookmark",
+      "url": "https://sede.gobiernodecanarias.org/sede/tramitador/cumplimentar/solicitud/SOL_SEDE_8710896_1789689285564",
+      "title": "Sede electrónica del Gobierno de Canarias"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ bash pi/install.sh
 ```
 
 Requiere `pi`, Node.js 22.19 o superior (con `npx`), `git` y conexión a Internet.
-Instala todas las extensiones de `pi/extensions/install.sh` (incluido Ponytail, preguntas y permisos con `/full-access`), registra y descarga el MCP de Playwright y copia el tema Markus Minimal, dejándolo como predeterminado. Desactiva la copia anterior `intermediate-permissions.ts` para no duplicar la política.
+Instala RTK con su hook global, las extensiones de Pi (incluido Ponytail, preguntas y permisos con `/full-access`), los MCPs de `.agents/mcp_config.json` y el tema Markus Minimal. Ponytail se descarga al commit fijado en `shared/vendor/ponytail/` y se carga desde ahí también para Antigravity. Desactiva la copia anterior `intermediate-permissions.ts` para no duplicar la política.
 Usa la configuración personal de Pi (`~/.pi/agent`, o `PI_CODING_AGENT_DIR` si está definido), conserva los ajustes existentes y crea una copia de seguridad antes de cambiar el tema. Si un paso falla, se detiene; lo ya instalado no se revierte. Puedes volver a ejecutarlo.
 
 Después, abre `pi` o ejecuta `/reload`. Conserva este repositorio en su ubicación: el plugin local de preguntas se carga desde aquí. Las claves de proveedores y servicios se configuran aparte; el script no descarga herramientas que solo aparecen como recomendaciones en la tabla inferior ni los navegadores de Playwright.
@@ -19,6 +19,24 @@ Pruebas del instalador, sin descargar paquetes ni modificar tu configuración pe
 ```bash
 node --test pi/tests/*.test.mjs
 ```
+
+## Instalar Ladybird
+
+En Ubuntu 24.04 o Pop!_OS 24.04:
+
+```bash
+./ladybird/install.sh
+```
+
+Instala la versión oficial verificada, activa la barra e importa los marcadores guardados en `ladybird/Bookmarks.json`. El archivo contiene enlaces personales; revisa el aviso de privacidad antes de compartir el repositorio. [Detalles](ladybird/README.md).
+
+## Compartir Pi con Antigravity
+
+```bash
+./agy/install.sh
+```
+
+Configura RTK con su hook global y Antigravity desde las mismas fuentes `.agents/` que consume Pi para skills y MCPs. Las extensiones y el tema de Pi no son compatibles con Antigravity; [detalles y límites](agy/README.md).
 
 ## Instalar Herdr App
 
