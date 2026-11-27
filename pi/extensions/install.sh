@@ -10,6 +10,7 @@ done
 
 root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
 bash "$root/shared/install_ponytail.sh"
+bash "$root/shared/install_caveman.sh"
 ponytail="${PONYTAIL_DIR:-$root/shared/vendor/ponytail}"
 agent_dir="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
 extensions=(
@@ -20,6 +21,7 @@ extensions=(
   npm:@langfuse/pi-observability-plugin
   "$(cd "$(dirname "$0")/questions" && pwd)"
   "$(cd "$(dirname "$0")/permissions" && pwd)"
+  "$(cd "$(dirname "$0")/caveman" && pwd)"
   npm:@juicesharp/rpiv-todo
   npm:@hank-warren/pi-plan-mode
   "$ponytail"

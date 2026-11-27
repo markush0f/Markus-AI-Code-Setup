@@ -9,7 +9,7 @@ bash pi/install.sh
 ```
 
 Requiere `pi`, Node.js 22.19 o superior (con `npx`), `git` y conexión a Internet.
-Instala RTK con su hook global, las extensiones de Pi (incluido Ponytail, preguntas y permisos con `/full-access`), los MCPs de `.agents/mcp_config.json` y el tema Markus Minimal. Ponytail se descarga al commit fijado en `shared/vendor/ponytail/` y se carga desde ahí también para Antigravity. Desactiva la copia anterior `intermediate-permissions.ts` para no duplicar la política.
+Instala RTK con su hook global, CodeGraph (binario + MCP), las extensiones de Pi (incluido Ponytail, Caveman, preguntas y permisos con `/full-access`), los MCPs de `.agents/mcp_config.json` y el tema Markus Minimal. Ponytail y Caveman se descargan a sus commits fijados en `shared/vendor/` y se comparten también con Antigravity. Desactiva la copia anterior `intermediate-permissions.ts` para no duplicar la política.
 Usa la configuración personal de Pi (`~/.pi/agent`, o `PI_CODING_AGENT_DIR` si está definido), conserva los ajustes existentes y crea una copia de seguridad antes de cambiar el tema. Si un paso falla, se detiene; lo ya instalado no se revierte. Puedes volver a ejecutarlo.
 
 Después, abre `pi` o ejecuta `/reload`. Conserva este repositorio en su ubicación: el plugin local de preguntas se carga desde aquí. Las claves de proveedores y servicios se configuran aparte; el script no descarga herramientas que solo aparecen como recomendaciones en la tabla inferior ni los navegadores de Playwright.

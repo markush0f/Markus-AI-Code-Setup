@@ -10,6 +10,7 @@ done
 
 root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
 agent_dir="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
+bash "$root/shared/install_codegraph.sh"
 python3 "$root/shared/install_mcp_config.py" "$root/.agents/mcp_config.json" "$agent_dir/mcp.json"
 
 printf 'Descargando @playwright/mcp...\n'

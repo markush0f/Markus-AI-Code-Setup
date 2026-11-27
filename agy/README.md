@@ -1,6 +1,6 @@
 # Pi → Antigravity
 
-La configuración compartida vive en `.agents/`: contiene `mcp_config.json` y las skills adaptadas en `.agents/skills/`. Ponytail se descarga una sola vez, fijado al commit configurado, en `shared/vendor/ponytail/` (ignorado por Git); Pi carga ese paquete local y Antigravity referencia sus mismas skills. Pi descubre `.agents/skills` directamente y Antigravity las carga como personalizaciones del workspace.
+La configuración compartida vive en `.agents/`: contiene `mcp_config.json` y las skills adaptadas en `.agents/skills/`. Ponytail y Caveman se descargan una sola vez, fijados al commit configurado, en `shared/vendor/` (ignorado por Git); Pi carga esos paquetes locales y Antigravity reutiliza las mismas fuentes. Pi descubre `.agents/skills` directamente y Antigravity las carga como personalizaciones del workspace.
 
 Ejecuta:
 
@@ -10,8 +10,10 @@ Ejecuta:
 
 El instalador configura Antigravity en `~/.gemini/config/` sin tocar la configuración de Pi e instala RTK si falta:
 
-- `skills.json` referencia `.agents/skills`, las skills personales de `~/.agents/skills` y Ponytail desde `shared/vendor/ponytail/skills`.
-- `mcp_config.json` se genera desde `.agents/mcp_config.json`, la misma fuente que consume el instalador de Pi.
+- `skills.json` referencia `.agents/skills` y las skills personales de `~/.agents/skills`.
+- Ponytail y Caveman se instalan como plugins nativos de Antigravity (`agy plugin install`) con sus skills y sus reglas siempre activas (`rules/AGENTS.md`); si `agy` no está en el `PATH`, registra sus skills en `skills.json`.
+- `mcp_config.json` se genera desde `.agents/mcp_config.json`, la misma fuente que consume el instalador de Pi (incluye Recraft, Playwright y CodeGraph).
+- CodeGraph se instala desde su release oficial (`v0.2.0`) en `~/.local/bin/codegraph` con verificación SHA-256 en Linux x86_64.
 - RTK se instala desde el release oficial con verificación SHA-256 y se inicializa globalmente con su hook nativo de Antigravity.
 - Ambos instaladores combinan los MCPs comunes con los servidores propios y hacen copia `.bak` cuando cambian un archivo existente.
 

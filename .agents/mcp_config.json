@@ -8,6 +8,11 @@
       "command": "npx",
       "args": ["-y", "@playwright/mcp@latest"],
       "description": "Automatización de navegador con Playwright."
+    },
+    "codegraph": {
+      "command": "codegraph",
+      "args": ["mcp"],
+      "description": "Grafo de llamadas y arquitectura del repositorio (Go y TypeScript/JavaScript)."
     }
   }
 }

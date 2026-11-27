@@ -16,6 +16,8 @@ function install(fail, check) {
     const log = path.join(temporary, 'commands.jsonl');
     const ponytailSource = path.join(temporary, 'ponytail-source');
     const ponytailDir = path.join(temporary, 'vendor/ponytail');
+    const cavemanSource = path.join(temporary, 'caveman-source');
+    const cavemanDir = path.join(temporary, 'vendor/caveman');
     fs.mkdirSync(bin);
     fs.mkdirSync(agent);
     fs.mkdirSync(path.join(ponytailSource, 'skills/example'), { recursive: true });
@@ -23,14 +25,22 @@ function install(fail, check) {
     fs.writeFileSync(path.join(ponytailSource, 'package.json'), JSON.stringify({ name: 'ponytail-test' }));
     fs.writeFileSync(path.join(ponytailSource, 'skills/example/SKILL.md'), '---\nname: example\ndescription: test\n---\n');
     fs.writeFileSync(path.join(ponytailSource, 'pi-extension/index.js'), '');
-    const git = (...args) => spawnSync('git', args, { cwd: ponytailSource, encoding: 'utf8' });
-    assert.equal(git('init', '-q').status, 0);
-    assert.equal(git('add', '.').status, 0);
-    assert.equal(git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '-qm', 'fixture').status, 0);
-    const ponytailCommit = git('rev-parse', 'HEAD').stdout.trim();
+    const gitIn = (cwd, ...args) => spawnSync('git', args, { cwd, encoding: 'utf8' });
+    assert.equal(gitIn(ponytailSource, 'init', '-q').status, 0);
+    assert.equal(gitIn(ponytailSource, 'add', '.').status, 0);
+    assert.equal(gitIn(ponytailSource, '-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '-qm', 'fixture').status, 0);
+    const ponytailCommit = gitIn(ponytailSource, 'rev-parse', 'HEAD').stdout.trim();
+    fs.mkdirSync(path.join(cavemanSource, 'skills/caveman'), { recursive: true });
+    fs.mkdirSync(path.join(cavemanSource, 'src/rules'), { recursive: true });
+    fs.writeFileSync(path.join(cavemanSource, 'skills/caveman/SKILL.md'), '---\nname: caveman\ndescription: test\n---\n');
+    fs.writeFileSync(path.join(cavemanSource, 'src/rules/caveman-activate.md'), 'Respond terse.\n');
+    assert.equal(gitIn(cavemanSource, 'init', '-q').status, 0);
+    assert.equal(gitIn(cavemanSource, 'add', '.').status, 0);
+    assert.equal(gitIn(cavemanSource, '-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '-qm', 'fixture').status, 0);
+    const cavemanCommit = gitIn(cavemanSource, 'rev-parse', 'HEAD').stdout.trim();
     const legacyPonytail = 'git:github.com/DietrichGebert/ponytail@ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10';
     fs.writeFileSync(path.join(agent, 'settings.json'), JSON.stringify({ model: 'keep-me', packages: [legacyPonytail] }));
-    for (const command of ['pi', 'npx', 'rtk']) {
+    for (const command of ['pi', 'npx', 'rtk', 'codegraph']) {
       fs.writeFileSync(path.join(bin, command), `#!${process.execPath}
 const fs = require('node:fs');
 const args = process.argv.slice(2);
@@ -49,31 +59,34 @@ if (${JSON.stringify(command)} === 'pi' && ['install', 'remove'].includes(args[0
     const run = () => spawnSync('bash', [path.join(root, 'install.sh')], {
       cwd: temporary,
       env: { ...process.env, PATH: `${bin}:${process.env.PATH}`, PI_CODING_AGENT_DIR: agent,
-        SETUP_LOG: log, FAIL_INSTALL: fail ? '1' : '0', RTK_BIN: path.join(bin, 'rtk'),
-        PONYTAIL_REPOSITORY: ponytailSource, PONYTAIL_COMMIT: ponytailCommit, PONYTAIL_DIR: ponytailDir },
+        SETUP_LOG: log, FAIL_INSTALL: fail ? '1' : '0', RTK_BIN: path.join(bin, 'rtk'), CODEGRAPH_BIN: path.join(bin, 'codegraph'),
+        PONYTAIL_REPOSITORY: ponytailSource, PONYTAIL_COMMIT: ponytailCommit, PONYTAIL_DIR: ponytailDir,
+        CAVEMAN_REPOSITORY: cavemanSource, CAVEMAN_COMMIT: cavemanCommit, CAVEMAN_DIR: cavemanDir },
       encoding: 'utf8',
     });
-    check({ run, agent, ponytailDir, commands: () => fs.readFileSync(log, 'utf8').trim().split('\n').map(JSON.parse) });
+    check({ run, agent, ponytailDir, cavemanDir, commands: () => fs.readFileSync(log, 'utf8').trim().split('\n').map(JSON.parse) });
   } finally {
     fs.rmSync(temporary, { recursive: true, force: true });
   }
 }
 
 test('single installer runs all installers from another directory and can be repeated', () => {
-  install(false, ({ run, agent, ponytailDir, commands }) => {
+  install(false, ({ run, agent, ponytailDir, cavemanDir, commands }) => {
     const result = run();
     assert.equal(result.status, 0, result.stderr);
     const calls = commands();
     const extensions = calls.filter(args => args[0] === 'pi' && args[1] === 'install');
-    assert.equal(extensions.length, 10);
+    assert.equal(extensions.length, 11);
     assert.ok(extensions.some(args => args[2] === path.join(root, 'extensions/permissions')));
     assert.ok(extensions.some(args => args[2] === path.join(root, 'extensions/questions')));
+    assert.ok(extensions.some(args => args[2] === path.join(root, 'extensions/caveman')));
     assert.ok(extensions.some(args => args[2] === ponytailDir));
+    assert.ok(fs.existsSync(path.join(cavemanDir, 'skills/caveman/SKILL.md')));
     assert.ok(calls.some(args => args[0] === 'pi' && args[1] === 'remove' && args[2].startsWith('git:github.com/DietrichGebert/ponytail@')));
     assert.ok(calls.some(args => args[0] === 'rtk' && args[1] === 'init' && args[2] === '--agent' && args[3] === 'pi' && args[4] === '--global'));
     assert.deepEqual(calls.at(-1), ['npx', '-y', '-p', '@playwright/mcp@latest', 'node', '-e', 'process.exit(0)']);
     const mcps = JSON.parse(fs.readFileSync(path.join(agent, 'mcp.json'), 'utf8')).mcpServers;
-    assert.deepEqual(Object.keys(mcps), ['recraft', 'playwright']);
+    assert.deepEqual(Object.keys(mcps), ['recraft', 'playwright', 'codegraph']);
     assert.equal(mcps.playwright.args.at(-1), '@playwright/mcp@latest');
     const settingsFile = path.join(agent, 'settings.json');
     const settings = JSON.parse(fs.readFileSync(settingsFile, 'utf8'));

@@ -1,0 +1,23 @@
+{
+  "name": "pi-caveman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Caveman voice and skills for Pi from shared/vendor/caveman",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension"],
+  "pi": {
+    "extensions": ["./index.js"],
+    "skills": [
+      "../../../shared/vendor/caveman/skills/caveman",
+      "../../../shared/vendor/caveman/skills/ultracave",
+      "../../../shared/vendor/caveman/skills/megacave",
+      "../../../shared/vendor/caveman/skills/caveman-commit",
+      "../../../shared/vendor/caveman/skills/caveman-review",
+      "../../../shared/vendor/caveman/skills/caveman-help",
+      "../../../shared/vendor/caveman/skills/caveman-stats",
+      "../../../shared/vendor/caveman/skills/caveman-compress",
+      "../../../shared/vendor/caveman/skills/cavecrew"
+    ]
+  },
+  "engines": { "node": ">=22.19.0" }
+}
