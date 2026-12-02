@@ -9,6 +9,11 @@
       "args": ["-y", "@playwright/mcp@latest"],
       "description": "Automatización de navegador con Playwright."
     },
+    "ssh-mcp": {
+      "command": "npx",
+      "args": ["-y", "ssh-mcp@2.30.0", "--hostKeyMode=strict"],
+      "description": "Acceso SSH y SFTP con perfiles, políticas de permisos y auditoría; requiere configuración local de hosts."
+    },
     "codegraph": {
       "command": "codegraph",
       "args": ["mcp"],

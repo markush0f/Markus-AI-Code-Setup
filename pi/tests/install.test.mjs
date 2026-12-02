@@ -86,8 +86,11 @@ test('single installer runs all installers from another directory and can be rep
     assert.ok(calls.some(args => args[0] === 'rtk' && args[1] === 'init' && args[2] === '--agent' && args[3] === 'pi' && args[4] === '--global'));
     assert.deepEqual(calls.at(-1), ['npx', '-y', '-p', '@playwright/mcp@latest', 'node', '-e', 'process.exit(0)']);
     const mcps = JSON.parse(fs.readFileSync(path.join(agent, 'mcp.json'), 'utf8')).mcpServers;
-    assert.deepEqual(Object.keys(mcps), ['recraft', 'playwright', 'codegraph']);
+    assert.deepEqual(Object.keys(mcps), ['recraft', 'playwright', 'ssh-mcp', 'codegraph']);
     assert.equal(mcps.playwright.args.at(-1), '@playwright/mcp@latest');
+    assert.equal(mcps['ssh-mcp'].command, 'npx');
+    assert.deepEqual(mcps['ssh-mcp'].args, ['-y', 'ssh-mcp@2.30.0', '--hostKeyMode=strict']);
+    assert.equal(mcps['ssh-mcp'].env, undefined);
     const settingsFile = path.join(agent, 'settings.json');
     const settings = JSON.parse(fs.readFileSync(settingsFile, 'utf8'));
     assert.equal(settings.model, 'keep-me');

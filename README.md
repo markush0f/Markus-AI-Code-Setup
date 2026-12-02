@@ -20,6 +20,31 @@ Pruebas del instalador, sin descargar paquetes ni modificar tu configuración pe
 node --test pi/tests/*.test.mjs
 ```
 
+## SSH MCP para Pi y Antigravity
+
+Ambos agentes reciben `ssh-mcp@2.30.0` desde `.agents/mcp_config.json`; `npx` lo descarga al conectar. Usa `--hostKeyMode=strict`: solo acepta hosts cuya clave esté fijada mediante `trustedHostKey`. Sin configuración local, permite descubrir herramientas pero rechaza operaciones remotas.
+
+En Linux, crea `~/.config/ssh-mcp/config.toml` (o `$XDG_CONFIG_HOME/ssh-mcp/config.toml`) con los hosts autorizados. Ejemplo inicial de solo lectura; sustituye alias y huella por valores reales verificados por un canal de confianza:
+
+```toml
+[defaults]
+defaultProfile = "servidor"
+approvalMode = "ask-all"
+
+[[profiles]]
+name = "servidor"
+sshConfigHost = "alias-en-tu-ssh-config"
+auth = "agent"
+group = "prod"
+role = "viewer"
+readOnly = true
+trustedHostKey = "SHA256:HUELLA_VERIFICADA"
+```
+
+Protege el directorio con `chmod 700 ~/.config/ssh-mcp` y el archivo con `chmod 600 ~/.config/ssh-mcp/config.toml` (adapta ambas rutas si usas `XDG_CONFIG_HOME`). Inicia los agentes con acceso a tu agente SSH (`SSH_AUTH_SOCK`). No guardes contraseñas ni claves privadas en este repositorio, no uses una cuenta root y no actives aprobación `auto` en producción. `ask-all` requiere soporte MCP de elicitation; si el cliente no lo soporta, rechaza la operación, no la autoriza automáticamente.
+
+Tras instalar, ejecuta `/reload` en Pi y recarga los servidores MCP en Antigravity. Los perfiles y credenciales permanecen locales; el instalador no importa hosts ni modifica `~/.ssh/config`. [Configuración y políticas oficiales](https://github.com/tufantunc/ssh-mcp#configuration).
+
 ## Instalar Ladybird
 
 En Ubuntu 24.04 o Pop!_OS 24.04:
