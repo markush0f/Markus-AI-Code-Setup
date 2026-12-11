@@ -20,6 +20,14 @@ Pruebas del instalador, sin descargar paquetes ni modificar tu configuración pe
 node --test pi/tests/*.test.mjs
 ```
 
+## Tema alternativo para Pi: IRA
+
+[IRA](pi/themes/ira/README.md) es un tema oscuro con acentos violetas, separadores de sección y paneles de código sin borde. Puedes probarlo sin cambiar el tema predeterminado del instalador:
+
+```bash
+pi --theme ./pi/themes/ira/ira.json --use-theme ira --extension ./pi/themes/ira/code-panel.ts
+```
+
 ## SSH MCP para Pi y Antigravity
 
 Ambos agentes reciben `ssh-mcp@2.30.0` desde `.agents/mcp_config.json`; `npx` lo descarga al conectar. Usa `--hostKeyMode=strict`: solo acepta hosts cuya clave esté fijada mediante `trustedHostKey`. Sin configuración local, permite descubrir herramientas pero rechaza operaciones remotas.
